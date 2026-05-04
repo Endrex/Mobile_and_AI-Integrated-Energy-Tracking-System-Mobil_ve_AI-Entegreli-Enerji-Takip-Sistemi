@@ -63,7 +63,7 @@ npm run build
 
 ---
 
-# 🇹🇷 EnerjiWatch Proje Notları (Türkçe Açıklama)
+# EnerjiWatch Proje Notları (Türkçe Açıklama)
 
 ## Amaç
 EnerjiWatch, cihazların güç tüketimini gerçek zamanlı izleyen ve eşik tabanlı anomali tespiti yapan bir arayüzdür.
