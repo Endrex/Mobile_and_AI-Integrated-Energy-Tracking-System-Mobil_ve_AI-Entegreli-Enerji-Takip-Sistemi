@@ -16,8 +16,9 @@ const ROLE_LABELS: Record<AIRole, { label: string; description: string }> = {
   budget_advisor:{ label: '💰 Bütçe Danışmanı', description: 'Maliyet analizi' },
 };
 
-// APK'da import.meta.env calismaz — key buraya yazilir
-const OPENROUTER_API_KEY = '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';
+// APK build aşamasında gerçek API KEY buraya manuel olarak eklenmelidir.
+// Güvenlik nedeniyle GitHub'a boş gönderilmiştir.
+const OPENROUTER_API_KEY = '';
 
 function getAnomalyMeta(type: AnomalyAlert['type']) {
   switch (type) {

@@ -1,4 +1,9 @@
 node_modules/
-.env.local
 dist/
-.gitignore/
+.env.local
+.env
+ios/App/Pods/
+ios/App/Frameworks/
+android/.gradle/
+android/app/build/
+*.log
