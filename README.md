@@ -1,16 +1,16 @@
-┌──────────────────────────────────────────┐
-│ 🔔 Anomaly Alerts          [2] ⚠️       │
-│──────────────────────────────────────────│
-│ 🔴 Living Room AC [Constant High]   ✓   │
-│    Critical: Power usage as expected...  │
-│    Power: 1200W | Expected: 563-938W     │
-│    04:00:08                              │
-│                                          │
-│ 🟠 Living Room AC [Sudden Spike]    ✓   │
-│    Manual anomaly triggered...           │
-│    Power: 1200W | Expected: 563-938W     │
-│    04:00:04                              │
-└──────────────────────────────────────────┘
+
+ 🔔 Anomaly Alerts          [2] ⚠️       
+
+ 🔴 Living Room AC [Constant High]   ✓   
+    Critical: Power usage as expected...  
+    Power: 1200W | Expected: 563-938W     
+    04:00:08                              
+                                          
+ 🟠 Living Room AC [Sudden Spike]    ✓   
+    Manual anomaly triggered...           
+    Power: 1200W | Expected: 563-938W     
+    04:00:04                              
+
 ##EnergyWatch Project Notes
 Objective
 EnergyWatch is a real-time interface designed to monitor device power consumption and perform threshold-based anomaly detection.
