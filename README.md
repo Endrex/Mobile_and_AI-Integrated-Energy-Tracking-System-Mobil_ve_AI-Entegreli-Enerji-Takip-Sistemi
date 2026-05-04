@@ -1,5 +1,5 @@
 
-#EnergyWatch
+## EnergyWatch
 
 **EnergyWatch** is a high-fidelity, real-time energy monitoring dashboard and anomaly detection system for smart households. Integrated with **Capacitor**, it provides a seamless cross-platform experience on Web, iOS, and Android.
 
